@@ -1,0 +1,20 @@
+#cloud-config
+hostname: asl-gateway
+manage_etc_hosts: true
+
+users:
+  - name: admin
+    groups: [adm, sudo, dialout, audio]
+    shell: /bin/bash
+    sudo: ALL=(ALL) NOPASSWD:ALL
+    ssh_authorized_keys:
+      - ssh-ed25519 YOUR_PUBLIC_SSH_KEY_HERE
+
+rpi:
+  enable_ssh: true
+
+package_update: true
+packages:
+  - curl
+  - git
+  - vim
