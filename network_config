@@ -1,1 +1,14 @@
-
+network:
+  version: 2
+  ethernets:
+    eth0:
+      dhcp4: false
+      addresses:
+        - 10.0.69.184/24
+      routes:
+        - to: default
+          via: 10.0.69.1
+      nameservers:
+        addresses:
+          - 10.0.69.1
+          - 1.1.1.1
