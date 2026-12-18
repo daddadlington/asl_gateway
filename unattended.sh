@@ -15,6 +15,7 @@ mount /dev/mmcblk0p1 /mnt
 # 4. Pull your declarative cloud-init configs from GitHub
 curl -L "https://githubusercontent.com" -o /mnt/user-data
 curl -L "https://githubusercontent.com" -o /mnt/meta-data
+curl -L "https://githubusercontent.com" -o /mnt/network-config
 
 # 5. Clean up and shut down
 umount /mnt
