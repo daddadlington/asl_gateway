@@ -13,7 +13,7 @@ sleep 2
 mount /dev/mmcblk0p1 /mnt
 
 # 4. Pull your declarative cloud-init configs from GitHub
-curl -L "https://githubusercontent.com" -o /mnt/user-data
+curl -L "https://github.com/daddadlington/asl_gateway/blob/04236ddf7bbefd8e413ada5c201632bb539ba49b/user-data" -o /mnt/user-data
 curl -L "https://github.com/daddadlington/asl_gateway/blob/47d540e7e5879a862bc39a31ad7bb129bcd21584/meta-data" -o /mnt/meta-data
 curl -L "https://github.com/daddadlington/asl_gateway/blob/132cfdaefc5ec98a2ae5f08ee855d2418acc1926/network_config" -o /mnt/network-config
 
