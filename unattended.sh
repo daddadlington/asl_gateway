@@ -14,7 +14,7 @@ mount /dev/mmcblk0p1 /mnt
 
 # 4. Pull your declarative cloud-init configs from GitHub
 curl -L "https://githubusercontent.com" -o /mnt/user-data
-curl -L "https://githubusercontent.com" -o /mnt/meta-data
+curl -L "https://github.com/daddadlington/asl_gateway/blob/47d540e7e5879a862bc39a31ad7bb129bcd21584/meta-data" -o /mnt/meta-data
 curl -L "https://githubusercontent.com" -o /mnt/network-config
 
 # 5. Clean up and shut down
