@@ -16,5 +16,8 @@ rpi:
 package_update: true
 packages:
   - curl
+  - wget
   - git
   - vim
+  - tmux
+  - nano
