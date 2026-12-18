@@ -3,12 +3,12 @@ hostname: asl-gateway
 manage_etc_hosts: true
 
 users:
-  - name: admin
+  - name: ruddlesdin
     groups: [adm, sudo, dialout, audio]
     shell: /bin/bash
     sudo: ALL=(ALL) NOPASSWD:ALL
     ssh_authorized_keys:
-      - ssh-ed25519 YOUR_PUBLIC_SSH_KEY_HERE
+      - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBotR/BDoYUacIwHA6CWPKrKxptiB5vJCmJkdX9dDOQO ruddlesdin
 
 rpi:
   enable_ssh: true
